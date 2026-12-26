@@ -1,12 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="8" fill="#0b1220"/>
-  <rect x="7" y="7" width="5" height="5" rx="1" fill="#fff"/>
-  <rect x="13.5" y="7" width="5" height="5" rx="1" fill="#2fc4b2"/>
-  <rect x="20" y="7" width="5" height="5" rx="1" fill="#fff"/>
-  <rect x="7" y="13.5" width="5" height="5" rx="1" fill="#fff" opacity=".5"/>
-  <rect x="13.5" y="13.5" width="5" height="5" rx="1" fill="#fff"/>
-  <rect x="20" y="13.5" width="5" height="5" rx="1" fill="#fff" opacity=".5"/>
-  <rect x="7" y="20" width="5" height="5" rx="1" fill="#fff"/>
-  <rect x="13.5" y="20" width="5" height="5" rx="1" fill="#fff" opacity=".5"/>
-  <rect x="20" y="20" width="5" height="5" rx="1" fill="#ff6b4a"/>
+  <rect width="32" height="32" rx="8" fill="#14213a"/>
+  <path fill="#fff" d="M24.88 22.68A10.4 10.4 0 1 1 15.91 5.65L15.91 10.59A5.5 5.5 0 1 0 21.13 19.54Z"/>
+  <path fill="#ff6b4a" d="M17.91 5.65A10.4 10.4 0 0 1 24.88 9.32L21.13 12.46A5.5 5.5 0 0 0 17.91 10.59Z"/>
 </svg>

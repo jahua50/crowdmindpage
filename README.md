@@ -8,8 +8,9 @@ zh/index.html         首頁・中文（網址為 /zh/）
 404.html              找不到頁面（英文為主，附中文）
 assets/css/style.css  樣式
 assets/js/main.js     頁尾年份
-assets/img/           產品標誌與分享預覽圖（og.png）
-assets/favicon.svg    網站圖示
+assets/img/           產品標誌、公司標誌 PNG 與分享預覽圖（og.png）
+assets/logo.svg       公司標誌（白底用，頁首）
+assets/favicon.svg    網站圖示（深底，線條加粗）
 robots.txt            允許所有爬蟲（含 ClaudeBot）
 vercel.json           Vercel 設定（/en/ 舊網址轉址至 /、安全標頭）
 sitemap.xml           網站地圖
