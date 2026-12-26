@@ -7,4 +7,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://crowdmindtech.com/sitemap.xml
+Sitemap: https://www.crowdmindtech.com/sitemap.xml
